@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://web.resource.org/cc/"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="600"
+   height="750"
+   id="svg2"
+   sodipodi:version="0.32"
+   inkscape:version="0.44"
+   version="1.0"
+   sodipodi:docbase="C:\Documents and Settings\ltljltlj\Desktop\Signs\Speed Limit Signs"
+   sodipodi:docname="Advisory Exit Speed English 10.svg">
+  <defs
+     id="defs4" />
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     gridtolerance="10000"
+     guidetolerance="10"
+     objecttolerance="10"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="1.0293333"
+     inkscape:cx="300"
+     inkscape:cy="375"
+     inkscape:document-units="px"
+     inkscape:current-layer="layer1"
+     width="600px"
+     height="750px"
+     inkscape:window-width="1280"
+     inkscape:window-height="968"
+     inkscape:window-x="-4"
+     inkscape:window-y="-4" />
+  <metadata
+     id="metadata7">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <path
+       style="color:black;fill:#f7d117;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.8735441;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;marker-mid:none;marker-end:none;visibility:visible;display:inline;overflow:visible"
+       d="M 37.5,0 L 562.5,0 C 583.275,0 600,16.725 600,37.5 L 600,712.5 C 600,733.275 583.275,750 562.5,750 L 37.5,750 C 16.725,750 0,733.275 0,712.5 L 0,37.5 C 0,16.725 16.725,0 37.5,0 z "
+       id="rect1890" />
+    <path
+       style="color:black;fill:black;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.8735441;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;marker-mid:none;marker-end:none;visibility:visible;display:inline;overflow:visible"
+       d="M 37.5,9.375 L 562.5,9.375 C 578.08125,9.375 590.625,21.91875 590.625,37.5 L 590.625,712.5 C 590.625,728.08125 578.08125,740.625 562.5,740.625 L 37.5,740.625 C 21.91875,740.625 9.375,728.08125 9.375,712.5 L 9.375,37.5 C 9.375,21.91875 21.91875,9.375 37.5,9.375 z "
+       id="rect2778" />
+    <path
+       style="color:black;fill:#f7d117;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.8735441;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;marker-mid:none;marker-end:none;visibility:visible;display:inline;overflow:visible"
+       d="M 37.5,25 L 562.5,25 C 569.425,25 575,30.575 575,37.5 L 575,237.5 C 575,244.425 569.425,250 562.5,250 L 37.5,250 C 30.575,250 25,244.425 25,237.5 L 25,37.5 C 25,30.575 30.575,25 37.5,25 z "
+       id="rect3665" />
+    <path
+       style="color:black;fill:#f7d117;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.8735441;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;marker-mid:none;marker-end:none;visibility:visible;display:inline;overflow:visible"
+       d="M 37.5,265.625 L 562.5,265.625 C 569.425,265.625 575,271.2 575,278.125 L 575,712.5 C 575,719.425 569.425,725 562.5,725 L 37.5,725 C 30.575,725 25,719.425 25,712.5 L 25,278.125 C 25,271.2 30.575,265.625 37.5,265.625 z "
+       id="rect5522" />
+    <path
+       transform="scale(1.011258,0.988868)"
+       style="font-size:150.9294281px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Roadgeek 2005 Series E"
+       d="M 145.23994,189.61073 L 145.23994,88.48599 L 219.04189,88.48599 L 219.04189,106.60139 L 163.65473,106.60139 L 163.65473,125.31557 L 193.83786,125.31557 L 193.83786,143.87775 L 163.65473,143.87775 L 163.65473,171.49994 L 220.85666,171.49994 L 220.85666,189.61073 L 145.23994,189.61073 z M 301.4156,189.61073 L 278.62511,153.84053 L 256.28601,189.61073 L 235.00629,189.61073 L 268.05895,136.33312 L 237.87583,88.48599 L 259.45954,88.48599 L 278.62511,119.4291 L 297.79529,88.48599 L 319.5264,88.48599 L 289.64267,136.33312 L 322.69533,189.61073 L 301.4156,189.61073 z M 343.04002,189.61073 L 343.04002,88.48599 L 361.15082,88.48599 L 361.15082,189.61073 L 343.04002,189.61073 z M 425.13277,106.29739 L 425.13277,189.61073 L 407.47337,189.61073 L 407.47337,106.29739 L 378.34502,106.29739 L 378.34502,88.48599 L 454.26112,88.48599 L 454.26112,106.29739 L 425.13277,106.29739 z "
+       id="text1891" />
+    <path
+       transform="scale(1.000005,0.999995)"
+       style="font-size:298.50241089px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Roadgeek 2005 Series E"
+       d="M 185.00373,537.5025 L 185.90558,387.95068 L 160.52631,387.95068 L 159.93419,359.30108 C 167.69552,357.50971 173.91431,355.02128 178.59059,351.83579 C 183.2668,348.65066 187.59384,343.8727 191.57173,337.50188 L 220.23044,337.50188 L 220.23044,537.5025 L 185.00373,537.5025 z M 440.0626,436.31339 C 440.0624,449.24907 438.52137,461.93565 435.43949,474.37318 C 432.35723,486.81083 427.4821,498.00344 420.81407,507.95106 C 414.1457,517.89873 405.53868,525.90755 394.993,531.97755 C 384.44701,538.04756 371.61012,541.08256 356.48229,541.08256 C 341.56071,541.08256 328.77696,538.14776 318.13099,532.27816 C 307.48488,526.40857 298.77766,518.59864 292.0093,508.84835 C 285.24085,499.09811 280.26551,488.00418 277.08327,475.56653 C 273.90096,463.12901 272.30983,450.34222 272.30985,437.20613 C 272.30983,424.07024 273.95107,411.28345 277.23358,398.84573 C 280.51602,386.40828 285.59005,375.41456 292.45567,365.86453 C 299.32119,356.31484 308.02842,348.6036 318.57736,342.73077 C 329.12616,336.85834 341.76112,333.92202 356.48229,333.92182 C 371.40971,333.92202 384.1464,336.90692 394.69238,342.87653 C 405.23807,348.84652 413.89519,356.65797 420.66377,366.3109 C 427.432,375.96417 432.35723,386.9093 435.43949,399.14634 C 438.52137,411.38366 440.0624,423.77266 440.0626,436.31339 L 440.0626,436.31339 z M 404.24376,437.20613 C 404.24361,416.11456 400.06535,399.59741 391.70899,387.65462 C 383.35235,375.71213 371.61012,369.74082 356.48229,369.74065 C 347.53051,369.74082 339.96958,371.83146 333.79945,376.01259 C 327.62916,380.19404 322.65382,385.51858 318.87342,391.98622 C 315.09288,398.45416 312.35698,405.61731 310.6657,413.4757 C 308.97429,421.33434 308.12862,428.94689 308.12868,436.31339 C 308.12862,458.60155 312.40708,475.66528 320.96407,487.50462 C 329.52091,499.34407 341.3603,505.26376 356.48229,505.26373 C 363.84877,505.26376 370.46687,503.62252 376.33659,500.34001 C 382.20606,497.05757 387.22998,492.38133 391.40838,486.31127 C 395.58649,480.24132 398.77028,472.97796 400.95976,464.52118 C 403.14894,456.06454 404.24361,446.66195 404.24376,436.31339 L 404.24376,437.20613 z "
+       id="text1905" />
+    <g
+       id="g1950"
+       transform="matrix(1.040908,0,0,1,-519.8243,364.9999)">
+      <path
+         id="text1932"
+         d="M 717.08608,310 L 717.08608,264.21774 L 695.0353,310 L 673.20657,264.21774 L 673.20657,310 L 660.00002,310 L 660.00002,235.00003 L 673.20657,235.00003 L 695.0353,279.43978 L 717.08608,235.00003 L 730.29605,235.00003 L 730.29605,310 L 717.08608,310 z "
+         style="font-size:111.93800354px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Roadgeek 2005 Series E" />
+      <path
+         id="text1938"
+         d="M 829.45255,257.94924 C 829.45248,259.88962 829.19172,261.82995 828.67027,263.77023 C 828.14868,265.71061 827.38404,267.53878 826.37637,269.25474 C 825.36856,270.97079 824.15586,272.55642 822.73825,274.01163 C 821.32051,275.46691 819.71553,276.67962 817.92329,277.64975 C 815.75972,278.84313 813.68901,279.62655 811.71115,280.00001 C 809.73319,280.37353 807.32657,280.56028 804.49127,280.56025 L 783.11347,280.56025 L 783.11347,310 L 769.45599,310 L 769.45599,235.00003 L 804.49127,235.00003 C 807.32657,235.00011 809.73319,235.22443 811.71115,235.673 C 813.68901,236.12172 815.75972,236.94272 817.92329,238.13599 C 821.50555,240.07639 824.32267,242.80014 826.37466,246.30725 C 828.42652,249.81448 829.45248,253.69514 829.45255,257.94924 L 829.45255,257.94924 z M 816.02053,257.94924 C 816.02048,255.0388 815.0133,252.72554 812.99901,251.00948 C 810.98462,249.29353 808.29787,248.43553 804.93878,248.43546 L 783.11347,248.43546 L 783.11347,267.12824 L 804.93878,267.12824 C 808.29787,267.12828 810.98462,266.28849 812.99901,264.60888 C 815.0133,262.92936 816.02048,260.70948 816.02053,257.94924 L 816.02053,257.94924 z "
+         style="font-size:111.93800354px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Roadgeek 2005 Series E" />
+      <path
+         id="text1942"
+         d="M 901.77777,310 L 901.77777,277.08952 L 868.08501,277.31498 L 868.08501,310 L 854.653,310 L 854.653,235.00003 L 868.08501,235.00003 L 868.08501,263.99228 L 901.77777,263.99228 L 901.77777,235.00003 L 915.20979,235.00003 L 915.20979,310 L 901.77777,310 z "
+         style="font-size:111.93800354px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125%;writing-mode:lr-tb;text-anchor:middle;font-family:Roadgeek 2005 Series E" />
+    </g>
+  </g>
+</svg>

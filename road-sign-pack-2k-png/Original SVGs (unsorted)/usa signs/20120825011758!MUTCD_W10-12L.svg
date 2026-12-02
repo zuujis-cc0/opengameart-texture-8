@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Generator: Adobe Illustrator 12.0.1, SVG Export Plug-In  -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   version="1.1"
+   width="286.39926"
+   height="286.40851"
+   viewBox="0 0 286.39926 286.40851"
+   enable-background="new 0 0 288 289"
+   xml:space="preserve"
+   id="svg2"
+   inkscape:version="0.48.2 r9819"
+   sodipodi:docname="AJAX1.svg"><metadata
+   id="metadata34"><rdf:RDF><cc:Work
+       rdf:about=""><dc:format>image/svg+xml</dc:format><dc:type
+         rdf:resource="http://purl.org/dc/dcmitype/StillImage" /></cc:Work></rdf:RDF></metadata><sodipodi:namedview
+   pagecolor="#ffffff"
+   bordercolor="#666666"
+   borderopacity="1"
+   objecttolerance="10"
+   gridtolerance="10"
+   guidetolerance="10"
+   inkscape:pageopacity="0"
+   inkscape:pageshadow="2"
+   inkscape:window-width="1280"
+   inkscape:window-height="1004"
+   id="namedview32"
+   showgrid="false"
+   fit-margin-top="0"
+   fit-margin-left="0"
+   fit-margin-right="0"
+   fit-margin-bottom="0"
+   inkscape:zoom="2.309719"
+   inkscape:cx="126.21237"
+   inkscape:cy="133.93905"
+   inkscape:window-x="-8"
+   inkscape:window-y="-8"
+   inkscape:window-maximized="1"
+   inkscape:current-layer="svg2" />
+<defs
+   id="defs4">
+</defs>
+<path
+   d="M 4.0949984,133.271 133.267,4.101 c 5.454,-5.468 14.401,-5.468 19.871,0 l 129.161,129.17 c 5.467,5.457 5.467,14.404 0,19.873 L 153.138,282.309 c -5.47,5.466 -14.417,5.466 -19.871,0 L 4.0949984,153.144 c -5.46,-5.468 -5.46,-14.416 0,-19.873 z"
+   id="path6"
+   style="fill:#ffd520;stroke:none"
+   inkscape:connector-curvature="0" />
+
+<path
+   clip-rule="evenodd"
+   d="M 7.2109984,135.321 135.314,7.21 c 4.333,-4.335 11.429,-4.335 15.764,0 l 128.108,128.111 c 4.335,4.334 4.335,11.438 0,15.773 L 151.077,279.202 c -4.335,4.332 -11.43,4.332 -15.764,0 L 7.2109984,151.094 c -4.334,-4.335 -4.334,-11.439 0,-15.773"
+   id="path10"
+   inkscape:connector-curvature="0"
+   style="fill-rule:evenodd;stroke:none;fill:#000000" />
+<path
+   clip-rule="evenodd"
+   d="M 11.220998,139.267 139.259,11.216 c 2.167,-2.17 5.709,-2.17 7.881,0 l 128.04,128.052 c 2.172,2.166 2.172,5.711 0,7.88 L 147.14,275.19 c -2.172,2.173 -5.713,2.173 -7.881,0 L 11.220998,147.147 c -2.1709996,-2.169 -2.1709996,-5.714 0,-7.88"
+   id="path12"
+   inkscape:connector-curvature="0"
+   style="fill:#ffd520;fill-rule:evenodd;stroke:none" />
+<polyline
+   clip-rule="evenodd"
+   points="126.458,200.141 126.489,245.153 161.614,245.153 161.614,165.384   126.458,200.141 "
+   id="polyline14"
+   style="fill-rule:evenodd;stroke:none;fill:#000000"
+   transform="translate(-0.80600158,-0.796)" />
+<polyline
+   clip-rule="evenodd"
+   points="172.229,86.225 178.902,92.894 185.377,86.428 188.607,89.661   182.136,96.134 191.988,105.987 198.458,99.514 201.771,102.823 195.289,109.283 201.973,115.969 195.323,122.637 188.65,115.954   181.938,122.637 188.625,129.326 181.978,135.968 175.309,129.296 168.814,135.792 175.483,142.463 168.824,149.14 162.142,142.463   155.458,149.111 162.154,155.806 155.458,162.499 148.766,155.806 142.172,162.4 148.837,169.107 142.273,175.695 135.577,168.995   128.882,175.695 135.577,182.384 128.984,188.978 122.292,182.284 115.699,188.879 122.371,195.572 115.763,202.186 109.086,195.51   102.412,202.164 99.182,198.953 105.807,192.179 95.933,182.303 89.245,189.003 86.021,185.783 92.738,179.102 86.021,172.445   92.631,165.831 99.306,172.507 105.925,165.919 99.233,159.224 105.818,152.648 112.487,159.323 119.218,152.636 112.52,145.936   119.094,139.366 125.767,146.035 132.403,139.442 125.713,132.746 132.403,126.054 139.095,132.746 145.74,126.063 139.063,119.388   145.74,112.717 152.412,119.388 158.907,112.893 152.235,106.222 158.878,99.577 165.547,106.251 172.248,99.556 165.573,92.882   172.229,86.225 "
+   id="polyline16"
+   style="fill-rule:evenodd;stroke:none;fill:#000000"
+   transform="translate(-0.80600158,-0.796)" />
+<polyline
+   clip-rule="evenodd"
+   points="175.464,102.772 185.387,112.692 178.653,119.419   168.736,109.5 175.464,102.772 "
+   id="polyline18"
+   style="fill:#ffd520;fill-rule:evenodd"
+   transform="translate(-0.80600158,-0.796)" />
+<polyline
+   clip-rule="evenodd"
+   points="162.124,116.109 172.042,126.032 165.547,132.527   155.628,122.604 162.124,116.109 "
+   id="polyline20"
+   style="fill:#ffd520;fill-rule:evenodd"
+   transform="translate(-0.80600158,-0.796)" />
+<polyline
+   clip-rule="evenodd"
+   points="148.953,129.281 158.878,139.201 152.209,145.867   142.29,135.944 148.953,129.281 "
+   id="polyline22"
+   style="fill:#ffd520;fill-rule:evenodd"
+   transform="translate(-0.80600158,-0.796)" />
+<polyline
+   clip-rule="evenodd"
+   points="135.604,142.637 145.512,152.555 138.926,159.149   129.006,149.229 135.604,142.637 "
+   id="polyline24"
+   style="fill:#ffd520;fill-rule:evenodd"
+   transform="translate(-0.80600158,-0.796)" />
+<polyline
+   clip-rule="evenodd"
+   points="122.413,155.827 132.333,165.75 125.633,172.438   115.721,162.524 122.413,155.827 "
+   id="polyline26"
+   style="fill:#ffd520;fill-rule:evenodd"
+   transform="translate(-0.80600158,-0.796)" />
+<polyline
+   clip-rule="evenodd"
+   points="109.126,169.113 119.04,179.033 112.453,185.628   102.527,175.708 109.126,169.113 "
+   id="polyline28"
+   style="fill:#ffd520;fill-rule:evenodd"
+   transform="translate(-0.80600158,-0.796)" />
+<polyline
+   clip-rule="evenodd"
+   points="161.614,87.78 161.588,42.772 126.458,42.772 126.458,122.541   161.614,87.78 "
+   id="polyline30"
+   style="fill-rule:evenodd;stroke:none;fill:#000000"
+   transform="translate(-0.80600158,-0.796)" />
+</svg>

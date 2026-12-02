@@ -1,0 +1,1011 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="489"
+   height="489"
+   id="svg2"
+   version="1.1"
+   inkscape:version="1.0 (4035a4fb49, 2020-05-01)"
+   sodipodi:docname="pink.svg"
+   viewBox="0 0 489 489">
+  <title
+     id="title1117">Colorpaper - JM 03 &quot;Peach&quot;</title>
+  <defs
+     id="defs4">
+    <meshgradient
+       y="0"
+       x="0"
+       gradientUnits="userSpaceOnUse"
+       id="meshgradient1125"
+       inkscape:collect="always"
+       type="bicubic">
+      <meshrow
+         id="meshrow46680">
+        <meshpatch
+           id="meshpatch46682">
+          <stop
+             path="c 180,0  360,0  540,0"
+             style="stop-color:#ffffff;stop-opacity:1"
+             id="stop46684" />
+          <stop
+             path="c 0,90  6.64265,188.858  0,433.852"
+             style="stop-color:#ffffff;stop-opacity:1"
+             id="stop46686" />
+          <stop
+             path="c -266.354,8.85744  -360,0.000564354  -540,0"
+             style="stop-color:#ffffff;stop-opacity:1"
+             id="stop46688" />
+          <stop
+             path="c 0,-89.9995  0,-343.852  0,-433.852"
+             style="stop-color:#ffe7f2;stop-opacity:1"
+             id="stop46690" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch46692">
+          <stop
+             path="c 180,0  360,0  540,0"
+             id="stop46694" />
+          <stop
+             path="c 0,90  0,195.5  0,433.852"
+             style="stop-color:#ffffff;stop-opacity:1"
+             id="stop46696" />
+          <stop
+             path="c -255.283,0.000564354  -404.284,0.000564354  -540,0"
+             style="stop-color:#fdffce;stop-opacity:1"
+             id="stop46698" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch46700">
+          <stop
+             path="c 180,0  360,0  540,0"
+             id="stop46702" />
+          <stop
+             path="c 0,90  0,343.853  0,433.852"
+             style="stop-color:#ffffff;stop-opacity:1"
+             id="stop46704" />
+          <stop
+             path="c -180,0.000564354  -258.146,2.21478  -540,0"
+             style="stop-color:#ffe7ea;stop-opacity:1"
+             id="stop46706" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch46708">
+          <stop
+             path="c 180,0  360,0  540,0"
+             id="stop46710" />
+          <stop
+             path="c 0,90  0,180  0,270"
+             style="stop-color:#ffffff;stop-opacity:1"
+             id="stop46712" />
+          <stop
+             path="c -180,0  -360,163.853  -540,163.852"
+             style="stop-color:#feffce;stop-opacity:1"
+             id="stop46714" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch46716">
+          <stop
+             path="c 180,0  360,0  540,0"
+             id="stop46718" />
+          <stop
+             path="c 39.8559,85.5716  -6.64283,230.928  -6.64263,320.927"
+             style="stop-color:#ffffff;stop-opacity:1"
+             id="stop46720" />
+          <stop
+             path="c -246.427,-26.5732  -428.64,-70.8576  -533.357,-50.927"
+             style="stop-color:#ffffff;stop-opacity:1"
+             id="stop46722" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch46724">
+          <stop
+             path="c 180,0  360,0  540,0"
+             id="stop46726" />
+          <stop
+             path="c 0,90  0,315.068  0,405.067"
+             style="stop-color:#ffffff;stop-opacity:1"
+             id="stop46728" />
+          <stop
+             path="c -180,-0.000426286  -366.643,-48.7117  -546.643,-84.14"
+             style="stop-color:#ffe2f0;stop-opacity:1"
+             id="stop46730" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch46732">
+          <stop
+             path="c 180,0  360,0  540,0"
+             id="stop46734" />
+          <stop
+             path="c 53.1412,81.1431  95.2118,153.429  137.282,261.143"
+             style="stop-color:#ffffff;stop-opacity:1"
+             id="stop46736" />
+          <stop
+             path="c -180,-0.000603928  -497.282,143.925  -677.282,143.924"
+             style="stop-color:#ffffff;stop-opacity:1"
+             id="stop46738" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch46740">
+          <stop
+             path="c 180,0  360,0  540,0"
+             id="stop46742" />
+          <stop
+             path="c 0,90  0,180  0,270"
+             style="stop-color:#ffffff;stop-opacity:1"
+             id="stop46744" />
+          <stop
+             path="c -180,0  -278.073,-8.85687  -402.718,-8.857"
+             style="stop-color:#ffeff0;stop-opacity:1"
+             id="stop46746" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch46748">
+          <stop
+             path="c 180,0  360,0  540,0"
+             id="stop46750" />
+          <stop
+             path="c 19.928,90  28.7848,162.286  28.7848,252.286"
+             style="stop-color:#ffffff;stop-opacity:1"
+             id="stop46752" />
+          <stop
+             path="c -180,-9.66672e-06  -388.784,17.7136  -568.785,17.714"
+             style="stop-color:#ffffff;stop-opacity:1"
+             id="stop46754" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch46756">
+          <stop
+             path="c 180,0  360,0  540,0"
+             id="stop46758" />
+          <stop
+             path="c 0,90  13.2852,195.5  13.2853,285.5"
+             style="stop-color:#ffffff;stop-opacity:1"
+             id="stop46760" />
+          <stop
+             path="c -241.998,0.000326271  -344.501,-33.2129  -524.5,-33.214"
+             style="stop-color:#ffeaac;stop-opacity:1"
+             id="stop46762" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch46764">
+          <stop
+             path="c 180,0  360,0  540,0"
+             id="stop46766" />
+          <stop
+             path="c 0,90  0,180  0,270"
+             style="stop-color:#ffffff;stop-opacity:1"
+             id="stop46768" />
+          <stop
+             path="c -180,0  -264.789,19.928  -526.715,15.5"
+             style="stop-color:#ffffff;stop-opacity:1"
+             id="stop46770" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch46772">
+          <stop
+             path="c 180,0  360,0  540,0"
+             id="stop46774" />
+          <stop
+             path="c 0,90  0,180  0,270"
+             style="stop-color:#ffffff;stop-opacity:1"
+             id="stop46776" />
+          <stop
+             path="c -180,0  -360,0  -540,0"
+             style="stop-color:#fffbfd;stop-opacity:1"
+             id="stop46778" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch46780">
+          <stop
+             path="c 180,0  360,0  540,0"
+             id="stop46782" />
+          <stop
+             path="c 0,90  0,180  0,270"
+             style="stop-color:#ffffff;stop-opacity:1"
+             id="stop46784" />
+          <stop
+             path="c -180,0  -360,0  -540,0"
+             style="stop-color:#ffffff;stop-opacity:1"
+             id="stop46786" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch46788">
+          <stop
+             path="c 180,0  360,0  540,0"
+             id="stop46790" />
+          <stop
+             path="c 0,185.211  0,239.784  0,329.784"
+             style="stop-color:#ffffff;stop-opacity:1"
+             id="stop46792" />
+          <stop
+             path="c -180,0.000207552  -360,-59.7838  -540,-59.784"
+             style="stop-color:#c3fffe;stop-opacity:1"
+             id="stop46794" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch46796">
+          <stop
+             path="c 180,0  360,0  540,0"
+             id="stop46798" />
+          <stop
+             path="c 0,90  0,180  0,270"
+             style="stop-color:#ffffff;stop-opacity:1"
+             id="stop46800" />
+          <stop
+             path="c -180,0  -360,59.7839  -540,59.784"
+             style="stop-color:#ffffff;stop-opacity:1"
+             id="stop46802" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch46804">
+          <stop
+             path="c 180,0  360,0  540,0"
+             id="stop46806" />
+          <stop
+             path="c 0,90  0,180  0,270"
+             style="stop-color:#ffffff;stop-opacity:1"
+             id="stop46808" />
+          <stop
+             path="c -180,0  -360,0  -540,0"
+             style="stop-color:#fff1d3;stop-opacity:1"
+             id="stop46810" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch46812">
+          <stop
+             path="c 180,0  360,0  540,0"
+             id="stop46814" />
+          <stop
+             path="c 0,90  0,180  0,270"
+             style="stop-color:#ffffff;stop-opacity:1"
+             id="stop46816" />
+          <stop
+             path="c -180,0  -360,0  -540,0"
+             style="stop-color:#ffffff;stop-opacity:1"
+             id="stop46818" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch46820">
+          <stop
+             path="c 180,0  360,0  540,0"
+             id="stop46822" />
+          <stop
+             path="c 0,90  0,180  0,270"
+             style="stop-color:#ffffff;stop-opacity:1"
+             id="stop46824" />
+          <stop
+             path="c -180,0  -360,0  -540,0"
+             style="stop-color:#ffe4e4;stop-opacity:1"
+             id="stop46826" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch46828">
+          <stop
+             path="c 180,0  360,0  540,0"
+             id="stop46830" />
+          <stop
+             path="c 0,90  0,180  0,270"
+             style="stop-color:#ffffff;stop-opacity:1"
+             id="stop46832" />
+          <stop
+             path="c -180,0  -360,0  -540,0"
+             style="stop-color:#ffffff;stop-opacity:1"
+             id="stop46834" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch46836">
+          <stop
+             path="c 180,0  360,0  540,0"
+             id="stop46838" />
+          <stop
+             path="c 0,90  0,180  0,270"
+             style="stop-color:#ffffff;stop-opacity:1"
+             id="stop46840" />
+          <stop
+             path="c -180,0  -360,0  -540,0"
+             style="stop-color:#ff2067;stop-opacity:1"
+             id="stop46842" />
+        </meshpatch>
+      </meshrow>
+      <meshrow
+         id="meshrow46844">
+        <meshpatch
+           id="meshpatch46846">
+          <stop
+             path="c 0,90.0005  -2.21426,264.142  -2.21422,323.141"
+             id="stop46848" />
+          <stop
+             path="c -244.212,62.0022  -364.431,33.2143  -540.002,-44.2804"
+             style="stop-color:#ffa8b9;stop-opacity:1"
+             id="stop46850" />
+          <stop
+             path="c -8.71288e-06,-89.9994  2.21422,-188.856  2.21622,-278.861"
+             style="stop-color:#ffb1d9;stop-opacity:1"
+             id="stop46852" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch46854">
+          <stop
+             path="c 0,129.856  -2.21422,186.642  -2.21422,232.358"
+             id="stop46856" />
+          <stop
+             path="c -308.425,6.64272  -421.997,70.8567  -540,90.783"
+             style="stop-color:#ffc7d8;stop-opacity:1"
+             id="stop46858" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch46860">
+          <stop
+             path="c 0,90.0005  -2.21422,142.358  -2.21422,232.358"
+             id="stop46862" />
+          <stop
+             path="c -180,6.93074e-05  -264.789,6.93074e-05  -540,0"
+             style="stop-color:#ffb5be;stop-opacity:1"
+             id="stop46864" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch46866">
+          <stop
+             path="c 0,90  0,180  0,270"
+             id="stop46868" />
+          <stop
+             path="c -180,0  -362.214,126.21  -542.214,126.21"
+             style="stop-color:#ffbfcb;stop-opacity:1"
+             id="stop46870" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch46872">
+          <stop
+             path="c 0.000133206,171.926  15.4994,253.069  15.4996,303.213"
+             id="stop46874" />
+          <stop
+             path="c -195.5,-39.8554  -368.856,-84.1393  -548.857,-84.14"
+             style="stop-color:#ffc7af;stop-opacity:1"
+             id="stop46876" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch46878">
+          <stop
+             path="c 0,89.9995  13.2853,226.5  11.0711,340.855"
+             id="stop46880" />
+          <stop
+             path="c -126.859,2.21426  -348.929,-81.9258  -542.214,-121.782"
+             style="stop-color:#ff7e7e;stop-opacity:1"
+             id="stop46882" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch46884">
+          <stop
+             path="c 39.8573,96.6421  42.0706,233.141  42.0697,323.142"
+             id="stop46886" />
+          <stop
+             path="c -323.923,79.7106  -528.279,161.638  -708.281,161.637"
+             style="stop-color:#ffa099;stop-opacity:1"
+             id="stop46888" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch46890">
+          <stop
+             path="c 0,125.427  -8.85688,215.429  -8.85687,276.643"
+             id="stop46892" />
+          <stop
+             path="c -100.288,0.00170092  -227.148,17.7151  -351.791,37.642"
+             style="stop-color:#ffa2ba;stop-opacity:1"
+             id="stop46894" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch46896">
+          <stop
+             path="c -0.000185982,89.9999  4.42833,160.072  4.42838,250.072"
+             id="stop46898" />
+          <stop
+             path="c -71.5033,-0.00107855  -402.069,44.2833  -582.07,44.285"
+             style="stop-color:#9ffffb;stop-opacity:1"
+             id="stop46900" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch46902">
+          <stop
+             path="c -0.000119879,90.0003  8.85688,193.286  8.85688,283.284"
+             id="stop46904" />
+          <stop
+             path="c -180,0.000613595  -348.929,-66.426  -528.929,-66.426"
+             style="stop-color:#ff878a;stop-opacity:1"
+             id="stop46906" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch46908">
+          <stop
+             path="c 0,90  0,180  0,270"
+             id="stop46910" />
+          <stop
+             path="c -180,0  -337.858,28.7849  -517.858,28.784"
+             style="stop-color:#ffbede;stop-opacity:1"
+             id="stop46912" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch46914">
+          <stop
+             path="c 0,90  0,180  0,270"
+             id="stop46916" />
+          <stop
+             path="c -180,0  -360,0  -540,0"
+             style="stop-color:#ffe6e8;stop-opacity:1"
+             id="stop46918" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch46920">
+          <stop
+             path="c 0,90  0,180  0,270"
+             id="stop46922" />
+          <stop
+             path="c -180,0  -360,0  -540,0"
+             style="stop-color:#ffd7eb;stop-opacity:1"
+             id="stop46924" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch46926">
+          <stop
+             path="c 0,90.0001  0,142.359  0,232.358"
+             id="stop46928" />
+          <stop
+             path="c -259.712,55.3549  -371.071,4.42794  -540,-22.142"
+             style="stop-color:#ff99cc;stop-opacity:1"
+             id="stop46930" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch46932">
+          <stop
+             path="c 0,90  5.43504e-05,272.998  0,362.997"
+             id="stop46934" />
+          <stop
+             path="c -180,-0.000347435  -360.001,-70.8554  -540,-70.855"
+             style="stop-color:#ff9999;stop-opacity:1"
+             id="stop46936" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch46938">
+          <stop
+             path="c 0,90  53.1412,160.072  81.9261,329.784"
+             id="stop46940" />
+          <stop
+             path="c -180,0.000306342  -441.925,33.2136  -621.926,33.213"
+             style="stop-color:#ffae87;stop-opacity:1"
+             id="stop46942" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch46944">
+          <stop
+             path="c 0,90  -2.21422,237.57  -2.21422,327.57"
+             id="stop46946" />
+          <stop
+             path="c -180,0.000801813  -275.86,2.21502  -455.86,2.214"
+             style="stop-color:#ffb5c2;stop-opacity:1"
+             id="stop46948" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch46950">
+          <stop
+             path="c 0,90  0,180  0,270"
+             id="stop46952" />
+          <stop
+             path="c -180,0  -362.214,57.5697  -542.214,57.57"
+             style="stop-color:#ffdaac;stop-opacity:1"
+             id="stop46954" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch46956">
+          <stop
+             path="c 0,90  0,180  0,270"
+             id="stop46958" />
+          <stop
+             path="c -180,0  -360,0  -540,0"
+             style="stop-color:#ff6767;stop-opacity:1"
+             id="stop46960" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch46962">
+          <stop
+             path="c 0,90  0,180  0,270"
+             id="stop46964" />
+          <stop
+             path="c -180,0  -360,0  -540,0"
+             style="stop-color:#ff13ec;stop-opacity:1"
+             id="stop46966" />
+        </meshpatch>
+      </meshrow>
+      <meshrow
+         id="meshrow46968">
+        <meshpatch
+           id="meshpatch46970">
+          <stop
+             path="c 6.00178e-05,90.004  -8e-05,87.0075  2e-05,177.004"
+             id="stop46972" />
+          <stop
+             path="c -180,0.00294008  -404.284,-90.78  -537.786,-44.2819"
+             style="stop-color:#ff917c;stop-opacity:1"
+             id="stop46974" />
+          <stop
+             path="c 0,-89.9995  -2.21422,-87.0014  -2.21602,-177.003"
+             style="stop-color:#ff9090;stop-opacity:1"
+             id="stop46976" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch46978">
+          <stop
+             path="c -8.71288e-06,90.0001  6.64266,64.8609  6.64266,154.861"
+             id="stop46980" />
+          <stop
+             path="c -180,0.000238838  -366.643,112.925  -546.643,112.926"
+             style="stop-color:#ffa899;stop-opacity:1"
+             id="stop46982" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch46984">
+          <stop
+             path="c -8.71288e-06,90.0001  2.21422,133.502  2.21422,223.502"
+             id="stop46986" />
+          <stop
+             path="c -180,0.000623759  -355.571,-68.6401  -535.572,-68.641"
+             style="stop-color:#ff9b87;stop-opacity:1"
+             id="stop46988" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch46990">
+          <stop
+             path="c 0,90  0,180  0,270"
+             id="stop46992" />
+          <stop
+             path="c -180,0  -360,79.7119  -540,79.712"
+             style="stop-color:#ff7c6c;stop-opacity:1"
+             id="stop46994" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch46996">
+          <stop
+             path="c -0.000350334,90.0008  -8.85707,95.8594  -8.85707,185.86"
+             id="stop46998" />
+          <stop
+             path="c -180,0  -306.859,0  -540,-1.13687e-13"
+             style="stop-color:#ff9a75;stop-opacity:1"
+             id="stop47000" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch47002">
+          <stop
+             path="c 3.43804e-05,90  -6.64264,151.215  -6.64266,194.717"
+             id="stop47004" />
+          <stop
+             path="c -89.2171,0.00123686  -364.428,-130.639  -544.429,-130.639"
+             style="stop-color:#ff3453;stop-opacity:1"
+             id="stop47006" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch47008">
+          <stop
+             path="c 0.00256726,89.9991  -19.9259,175.571  -66.4266,258.928"
+             id="stop47010" />
+          <stop
+             path="c -179.998,0.00115861  -576.991,97.4233  -648.497,97.426"
+             style="stop-color:#ff8f56;stop-opacity:1"
+             id="stop47012" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch47014">
+          <stop
+             path="c 1.29913e-05,90.0016  8.85687,173.357  8.85687,263.357"
+             id="stop47016" />
+          <stop
+             path="c -180,0  -247.076,33.2133  -427.075,33.213"
+             style="stop-color:#ff805d;stop-opacity:1"
+             id="stop47018" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch47020">
+          <stop
+             path="c 0.000139786,65.6426  -8.85688,253.07  -24.3564,340.855"
+             id="stop47022" />
+          <stop
+             path="c -180,-0.00116858  -368.857,-33.2145  -548.857,-33.213"
+             style="stop-color:#ff5370;stop-opacity:1"
+             id="stop47024" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch47026">
+          <stop
+             path="c -9.06426e-06,90.0006  -22.1422,151.215  -22.1422,241.216"
+             id="stop47028" />
+          <stop
+             path="c -180,-0.001  -351.143,33.2123  -531.143,33.213"
+             style="stop-color:#ff5a84;stop-opacity:1"
+             id="stop47030" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch47032">
+          <stop
+             path="c 0,90  0,180  0,270"
+             id="stop47034" />
+          <stop
+             path="c -180,0  -360,0  -540,0"
+             style="stop-color:#ff7e5a;stop-opacity:1"
+             id="stop47036" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch47038">
+          <stop
+             path="c 0,90  0,233.141  0,323.141"
+             id="stop47040" />
+          <stop
+             path="c -180,-0.000326889  -360,-53.1415  -540,-53.141"
+             style="stop-color:#ff809c;stop-opacity:1"
+             id="stop47042" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch47044">
+          <stop
+             path="c 0,90  0,182.214  0,358.569"
+             id="stop47046" />
+          <stop
+             path="c -226.499,-2.21462  -388.785,-28.7852  -540,-35.428"
+             style="stop-color:#ff4f6c;stop-opacity:1"
+             id="stop47048" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch47050">
+          <stop
+             path="c 0,89.9995  0,157.858  0,247.858"
+             id="stop47052" />
+          <stop
+             path="c -180,0  -360,88.5687  -540,88.569"
+             style="stop-color:#ff46a2;stop-opacity:1"
+             id="stop47054" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch47056">
+          <stop
+             path="c -2.14525e-06,89.9995  -13.2853,109.145  -13.2853,199.145"
+             id="stop47058" />
+          <stop
+             path="c -180,-0.000406658  -346.715,-22.1426  -526.715,-22.142"
+             style="stop-color:#ca65ff;stop-opacity:1"
+             id="stop47060" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch47062">
+          <stop
+             path="c -0.000288312,90.0002  -19.9279,135.715  -30.9991,214.644"
+             id="stop47064" />
+          <stop
+             path="c -357.137,2.21207  -461.854,22.1403  -604.212,17.714"
+             style="stop-color:#ff7f68;stop-opacity:1"
+             id="stop47066" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch47068">
+          <stop
+             path="c -2.17521e-06,90.0007  2.21422,122.43  2.21422,212.43"
+             id="stop47070" />
+          <stop
+             path="c -180,0  -309.073,4.42846  -489.073,4.428"
+             style="stop-color:#ff5d5d;stop-opacity:1"
+             id="stop47072" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch47074">
+          <stop
+             path="c 0,90  0,180  0,270"
+             id="stop47076" />
+          <stop
+             path="c -180,0  -360,0  -540,0"
+             style="stop-color:#999cff;stop-opacity:1"
+             id="stop47078" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch47080">
+          <stop
+             path="c 0,90  0,180  0,270"
+             id="stop47082" />
+          <stop
+             path="c -180,0  -360,0  -540,0"
+             style="stop-color:#ff5425;stop-opacity:1"
+             id="stop47084" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch47086">
+          <stop
+             path="c 0,90  0,180  0,270"
+             id="stop47088" />
+          <stop
+             path="c -180,0  -360,0  -540,0"
+             style="stop-color:#ff0c1c;stop-opacity:1"
+             id="stop47090" />
+        </meshpatch>
+      </meshrow>
+      <meshrow
+         id="meshrow47092">
+        <meshpatch
+           id="meshpatch47094">
+          <stop
+             path="c 2.47736e-05,90.0029  2.21426,56.0071  2.21426,146.004"
+             id="stop47096" />
+          <stop
+             path="c -180,0  -360,0  -540,0"
+             style="stop-color:#ff5466;stop-opacity:1"
+             id="stop47098" />
+          <stop
+             path="c 0,-90  0,-100.288  -0.00026,-190.286"
+             style="stop-color:#ff3b55;stop-opacity:1"
+             id="stop47100" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch47102">
+          <stop
+             path="c 1.73897e-05,90.0002  -4.42843,168.929  -4.42843,258.93"
+             id="stop47104" />
+          <stop
+             path="c -180,0  -360,0  -540,0"
+             style="stop-color:#ff6386;stop-opacity:1"
+             id="stop47106" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch47108">
+          <stop
+             path="c 0,90.0005  0,100.289  0,190.289"
+             id="stop47110" />
+          <stop
+             path="c -180,0  -360,0  -540,0"
+             style="stop-color:#ff585f;stop-opacity:1"
+             id="stop47112" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch47114">
+          <stop
+             path="c 0,90  0,180  0,270"
+             id="stop47116" />
+          <stop
+             path="c -180,0  -360,0  -540,0.001"
+             style="stop-color:#ff2759;stop-opacity:1"
+             id="stop47118" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch47120">
+          <stop
+             path="c 0,90  0,180  0,270"
+             id="stop47122" />
+          <stop
+             path="c -180,0  -298.002,0  -540,0"
+             style="stop-color:#ff349a;stop-opacity:1"
+             id="stop47124" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch47126">
+          <stop
+             path="c -3.44704e-05,90.0013  -4.42841,49.3626  -4.42841,139.361"
+             id="stop47128" />
+          <stop
+             path="c -180,0  -360,0  -540,0"
+             style="stop-color:#ff2042;stop-opacity:1"
+             id="stop47130" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch47132">
+          <stop
+             path="c -79.7097,123.215  -112.922,146.786  -112.922,236.786"
+             id="stop47134" />
+          <stop
+             path="c -180,0  -360,0  -540.003,0.001"
+             style="stop-color:#fc0036;stop-opacity:1"
+             id="stop47136" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch47138">
+          <stop
+             path="c 0,90  0,180  0,270"
+             id="stop47140" />
+          <stop
+             path="c -180,0  -360,0  -539.997,-0.001"
+             style="stop-color:#ff4a5a;stop-opacity:1"
+             id="stop47142" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch47144">
+          <stop
+             path="c 2.61026e-05,89.9988  -8.85684,146.787  -8.85684,236.787"
+             id="stop47146" />
+          <stop
+             path="c -308.425,0  -360,0  -540,0"
+             style="stop-color:#a8396d;stop-opacity:1"
+             id="stop47148" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch47150">
+          <stop
+             path="c -1e-05,89.999  -1e-05,179.999  -1e-05,269.999"
+             id="stop47152" />
+          <stop
+             path="c -180,0  -360,0  -540,0.001"
+             style="stop-color:#ff3636;stop-opacity:1"
+             id="stop47154" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch47156">
+          <stop
+             path="c 0,90  0,180  0,270"
+             id="stop47158" />
+          <stop
+             path="c -180,0  -360,0  -540,-0.001"
+             style="stop-color:#ff2e2e;stop-opacity:1"
+             id="stop47160" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch47162">
+          <stop
+             path="c 0,89.9997  0,126.859  0,216.859"
+             id="stop47164" />
+          <stop
+             path="c -180,0  -360,0  -540,0"
+             style="stop-color:#ff5356;stop-opacity:1"
+             id="stop47166" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch47168">
+          <stop
+             path="c 0,89.9996  0,91.4308  0,181.431"
+             id="stop47170" />
+          <stop
+             path="c -180,0  -360,0  -540,0"
+             style="stop-color:#e100f1;stop-opacity:1"
+             id="stop47172" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch47174">
+          <stop
+             path="c 0,90  0,180  0,270"
+             id="stop47176" />
+          <stop
+             path="c -180,0  -360,0  -540,0"
+             style="stop-color:#6829ff;stop-opacity:1"
+             id="stop47178" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch47180">
+          <stop
+             path="c -8.54959e-05,89.9997  13.2853,157.858  13.2853,247.858"
+             id="stop47182" />
+          <stop
+             path="c -180,0  -360,0  -540,0"
+             style="stop-color:#7829ff;stop-opacity:1"
+             id="stop47184" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch47186">
+          <stop
+             path="c -35.4274,120.997  -50.9269,175.573  -50.9269,265.573"
+             id="stop47188" />
+          <stop
+             path="c -180,0  -360,0  -540,-0.001"
+             style="stop-color:#ffb84b;stop-opacity:1"
+             id="stop47190" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch47192">
+          <stop
+             path="c 0,90  0,180  0,270"
+             id="stop47194" />
+          <stop
+             path="c -180,0  -360,0  -540,0.001"
+             style="stop-color:#ff2b2b;stop-opacity:1"
+             id="stop47196" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch47198">
+          <stop
+             path="c 0,90  0,180  0,270"
+             id="stop47200" />
+          <stop
+             path="c -180,0  -360,0  -540,0"
+             style="stop-color:#ff4444;stop-opacity:1"
+             id="stop47202" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch47204">
+          <stop
+             path="c 0,90  0,180  0,270"
+             id="stop47206" />
+          <stop
+             path="c -180,0  -360,0  -540,0"
+             style="stop-color:#fc007e;stop-opacity:1"
+             id="stop47208" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch47210">
+          <stop
+             path="c 0,90  0,180  0,270"
+             id="stop47212" />
+          <stop
+             path="c -180,0  -360,0  -540,0"
+             style="stop-color:#ff1e50;stop-opacity:1"
+             id="stop47214" />
+        </meshpatch>
+      </meshrow>
+    </meshgradient>
+  </defs>
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#eaeaea"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="1"
+     inkscape:pageshadow="2"
+     inkscape:zoom="0.084099906"
+     inkscape:cx="6315.1513"
+     inkscape:cy="-71.607805"
+     inkscape:document-units="px"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     inkscape:showpageshadow="false"
+     inkscape:window-width="1304"
+     inkscape:window-height="745"
+     inkscape:window-x="54"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:document-rotation="0"
+     inkscape:snap-global="false" />
+  <metadata
+     id="metadata7">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title>Colorpaper - JM 03 &quot;Peach&quot;</dc:title>
+        <cc:license
+           rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/" />
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>Roberto Mocci</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:rights>
+          <cc:Agent>
+            <dc:title>public domain</dc:title>
+          </cc:Agent>
+        </dc:rights>
+        <dc:coverage>avreference </dc:coverage>
+      </cc:Work>
+      <cc:License
+         rdf:about="http://creativecommons.org/publicdomain/zero/1.0/">
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#Reproduction" />
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#Distribution" />
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#DerivativeWorks" />
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(0,-563.36218)">
+    <path
+       id="rect45"
+       style="fill:url(#meshgradient1125);fill-opacity:1;stroke:none;stroke-width:2.20859"
+       d="M 0,0 V 1080 H 10800 V 0 Z"
+       transform="translate(0,563.36218)"
+       sodipodi:nodetypes="ccccc" />
+  </g>
+  <script
+     id="mesh_polyfill"
+     type="text/javascript">
+!function(){const t=&quot;http://www.w3.org/2000/svg&quot;,e=&quot;http://www.w3.org/1999/xlink&quot;,s=&quot;http://www.w3.org/1999/xhtml&quot;,r=2;if(document.createElementNS(t,&quot;meshgradient&quot;).x)return;const n=(t,e,s,r)=&gt;{let n=new x(.5*(e.x+s.x),.5*(e.y+s.y)),o=new x(.5*(t.x+e.x),.5*(t.y+e.y)),i=new x(.5*(s.x+r.x),.5*(s.y+r.y)),a=new x(.5*(n.x+o.x),.5*(n.y+o.y)),h=new x(.5*(n.x+i.x),.5*(n.y+i.y)),l=new x(.5*(a.x+h.x),.5*(a.y+h.y));return[[t,o,a,l],[l,h,i,r]]},o=t=&gt;{let e=t[0].distSquared(t[1]),s=t[2].distSquared(t[3]),r=.25*t[0].distSquared(t[2]),n=.25*t[1].distSquared(t[3]),o=e&gt;s?e:s,i=r&gt;n?r:n;return 18*(o&gt;i?o:i)},i=(t,e)=&gt;Math.sqrt(t.distSquared(e)),a=(t,e)=&gt;t.scale(2/3).add(e.scale(1/3)),h=t=&gt;{let e,s,r,n,o,i,a,h=new g;return t.match(/(\w+\(\s*[^)]+\))+/g).forEach(t=&gt;{let l=t.match(/[\w.-]+/g),d=l.shift();switch(d){case&quot;translate&quot;:2===l.length?e=new g(1,0,0,1,l[0],l[1]):(console.error(&quot;mesh.js: translate does not have 2 arguments!&quot;),e=new g(1,0,0,1,0,0)),h=h.append(e);break;case&quot;scale&quot;:1===l.length?s=new g(l[0],0,0,l[0],0,0):2===l.length?s=new g(l[0],0,0,l[1],0,0):(console.error(&quot;mesh.js: scale does not have 1 or 2 arguments!&quot;),s=new g(1,0,0,1,0,0)),h=h.append(s);break;case&quot;rotate&quot;:if(3===l.length&amp;&amp;(e=new g(1,0,0,1,l[1],l[2]),h=h.append(e)),l[0]){r=l[0]*Math.PI/180;let t=Math.cos(r),e=Math.sin(r);Math.abs(t)&lt;1e-16&amp;&amp;(t=0),Math.abs(e)&lt;1e-16&amp;&amp;(e=0),a=new g(t,e,-e,t,0,0),h=h.append(a)}else console.error(&quot;math.js: No argument to rotate transform!&quot;);3===l.length&amp;&amp;(e=new g(1,0,0,1,-l[1],-l[2]),h=h.append(e));break;case&quot;skewX&quot;:l[0]?(r=l[0]*Math.PI/180,n=Math.tan(r),o=new g(1,0,n,1,0,0),h=h.append(o)):console.error(&quot;math.js: No argument to skewX transform!&quot;);break;case&quot;skewY&quot;:l[0]?(r=l[0]*Math.PI/180,n=Math.tan(r),i=new g(1,n,0,1,0,0),h=h.append(i)):console.error(&quot;math.js: No argument to skewY transform!&quot;);break;case&quot;matrix&quot;:6===l.length?h=h.append(new g(...l)):console.error(&quot;math.js: Incorrect number of arguments for matrix!&quot;);break;default:console.error(&quot;mesh.js: Unhandled transform type: &quot;+d)}}),h},l=t=&gt;{let e=[],s=t.split(/[ ,]+/);for(let t=0,r=s.length-1;t&lt;r;t+=2)e.push(new x(parseFloat(s[t]),parseFloat(s[t+1])));return e},d=(t,e)=&gt;{for(let s in e)t.setAttribute(s,e[s])},c=(t,e,s,r,n)=&gt;{let o,i,a=[0,0,0,0];for(let h=0;h&lt;3;++h)e[h]&lt;t[h]&amp;&amp;e[h]&lt;s[h]||t[h]&lt;e[h]&amp;&amp;s[h]&lt;e[h]?a[h]=0:(a[h]=.5*((e[h]-t[h])/r+(s[h]-e[h])/n),o=Math.abs(3*(e[h]-t[h])/r),i=Math.abs(3*(s[h]-e[h])/n),a[h]&gt;o?a[h]=o:a[h]&gt;i&amp;&amp;(a[h]=i));return a},u=[[1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0],[-3,3,0,0,-2,-1,0,0,0,0,0,0,0,0,0,0],[2,-2,0,0,1,1,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0],[0,0,0,0,0,0,0,0,-3,3,0,0,-2,-1,0,0],[0,0,0,0,0,0,0,0,2,-2,0,0,1,1,0,0],[-3,0,3,0,0,0,0,0,-2,0,-1,0,0,0,0,0],[0,0,0,0,-3,0,3,0,0,0,0,0,-2,0,-1,0],[9,-9,-9,9,6,3,-6,-3,6,-6,3,-3,4,2,2,1],[-6,6,6,-6,-3,-3,3,3,-4,4,-2,2,-2,-2,-1,-1],[2,0,-2,0,0,0,0,0,1,0,1,0,0,0,0,0],[0,0,0,0,2,0,-2,0,0,0,0,0,1,0,1,0],[-6,6,6,-6,-4,-2,4,2,-3,3,-3,3,-2,-1,-2,-1],[4,-4,-4,4,2,2,-2,-2,2,-2,2,-2,1,1,1,1]],f=t=&gt;{let e=[];for(let s=0;s&lt;16;++s){e[s]=0;for(let r=0;r&lt;16;++r)e[s]+=u[s][r]*t[r]}return e},p=(t,e,s)=&gt;{const r=e*e,n=s*s,o=e*e*e,i=s*s*s;return t[0]+t[1]*e+t[2]*r+t[3]*o+t[4]*s+t[5]*s*e+t[6]*s*r+t[7]*s*o+t[8]*n+t[9]*n*e+t[10]*n*r+t[11]*n*o+t[12]*i+t[13]*i*e+t[14]*i*r+t[15]*i*o},y=t=&gt;{let e=[],s=[],r=[];for(let s=0;s&lt;4;++s)e[s]=[],e[s][0]=n(t[0][s],t[1][s],t[2][s],t[3][s]),e[s][1]=[],e[s][1].push(...n(...e[s][0][0])),e[s][1].push(...n(...e[s][0][1])),e[s][2]=[],e[s][2].push(...n(...e[s][1][0])),e[s][2].push(...n(...e[s][1][1])),e[s][2].push(...n(...e[s][1][2])),e[s][2].push(...n(...e[s][1][3]));for(let t=0;t&lt;8;++t){s[t]=[];for(let r=0;r&lt;4;++r)s[t][r]=[],s[t][r][0]=n(e[0][2][t][r],e[1][2][t][r],e[2][2][t][r],e[3][2][t][r]),s[t][r][1]=[],s[t][r][1].push(...n(...s[t][r][0][0])),s[t][r][1].push(...n(...s[t][r][0][1])),s[t][r][2]=[],s[t][r][2].push(...n(...s[t][r][1][0])),s[t][r][2].push(...n(...s[t][r][1][1])),s[t][r][2].push(...n(...s[t][r][1][2])),s[t][r][2].push(...n(...s[t][r][1][3]))}for(let t=0;t&lt;8;++t){r[t]=[];for(let e=0;e&lt;8;++e)r[t][e]=[],r[t][e][0]=s[t][0][2][e],r[t][e][1]=s[t][1][2][e],r[t][e][2]=s[t][2][2][e],r[t][e][3]=s[t][3][2][e]}return r};class x{constructor(t,e){this.x=t||0,this.y=e||0}toString(){return`(x=${this.x}, y=${this.y})`}clone(){return new x(this.x,this.y)}add(t){return new x(this.x+t.x,this.y+t.y)}scale(t){return void 0===t.x?new x(this.x*t,this.y*t):new x(this.x*t.x,this.y*t.y)}distSquared(t){let e=this.x-t.x,s=this.y-t.y;return e*e+s*s}transform(t){let e=this.x*t.a+this.y*t.c+t.e,s=this.x*t.b+this.y*t.d+t.f;return new x(e,s)}}class g{constructor(t,e,s,r,n,o){void 0===t?(this.a=1,this.b=0,this.c=0,this.d=1,this.e=0,this.f=0):(this.a=t,this.b=e,this.c=s,this.d=r,this.e=n,this.f=o)}toString(){return`affine: ${this.a} ${this.c} ${this.e} \n       ${this.b} ${this.d} ${this.f}`}append(t){t instanceof g||console.error(&quot;mesh.js: argument to Affine.append is not affine!&quot;);let e=this.a*t.a+this.c*t.b,s=this.b*t.a+this.d*t.b,r=this.a*t.c+this.c*t.d,n=this.b*t.c+this.d*t.d,o=this.a*t.e+this.c*t.f+this.e,i=this.b*t.e+this.d*t.f+this.f;return new g(e,s,r,n,o,i)}}class w{constructor(t,e){this.nodes=t,this.colors=e}paintCurve(t,e){if(o(this.nodes)&gt;r){const s=n(...this.nodes);let r=[[],[]],o=[[],[]];for(let t=0;t&lt;4;++t)r[0][t]=this.colors[0][t],r[1][t]=(this.colors[0][t]+this.colors[1][t])/2,o[0][t]=r[1][t],o[1][t]=this.colors[1][t];let i=new w(s[0],r),a=new w(s[1],o);i.paintCurve(t,e),a.paintCurve(t,e)}else{let s=Math.round(this.nodes[0].x);if(s&gt;=0&amp;&amp;s&lt;e){let r=4*(~~this.nodes[0].y*e+s);t[r]=Math.round(this.colors[0][0]),t[r+1]=Math.round(this.colors[0][1]),t[r+2]=Math.round(this.colors[0][2]),t[r+3]=Math.round(this.colors[0][3])}}}}class m{constructor(t,e){this.nodes=t,this.colors=e}split(){let t=[[],[],[],[]],e=[[],[],[],[]],s=[[[],[]],[[],[]]],r=[[[],[]],[[],[]]];for(let s=0;s&lt;4;++s){const r=n(this.nodes[0][s],this.nodes[1][s],this.nodes[2][s],this.nodes[3][s]);t[0][s]=r[0][0],t[1][s]=r[0][1],t[2][s]=r[0][2],t[3][s]=r[0][3],e[0][s]=r[1][0],e[1][s]=r[1][1],e[2][s]=r[1][2],e[3][s]=r[1][3]}for(let t=0;t&lt;4;++t)s[0][0][t]=this.colors[0][0][t],s[0][1][t]=this.colors[0][1][t],s[1][0][t]=(this.colors[0][0][t]+this.colors[1][0][t])/2,s[1][1][t]=(this.colors[0][1][t]+this.colors[1][1][t])/2,r[0][0][t]=s[1][0][t],r[0][1][t]=s[1][1][t],r[1][0][t]=this.colors[1][0][t],r[1][1][t]=this.colors[1][1][t];return[new m(t,s),new m(e,r)]}paint(t,e){let s,n=!1;for(let t=0;t&lt;4;++t)if((s=o([this.nodes[0][t],this.nodes[1][t],this.nodes[2][t],this.nodes[3][t]]))&gt;r){n=!0;break}if(n){let s=this.split();s[0].paint(t,e),s[1].paint(t,e)}else{new w([...this.nodes[0]],[...this.colors[0]]).paintCurve(t,e)}}}class b{constructor(t){this.readMesh(t),this.type=t.getAttribute(&quot;type&quot;)||&quot;bilinear&quot;}readMesh(t){let e=[[]],s=[[]],r=Number(t.getAttribute(&quot;x&quot;)),n=Number(t.getAttribute(&quot;y&quot;));e[0][0]=new x(r,n);let o=t.children;for(let t=0,r=o.length;t&lt;r;++t){e[3*t+1]=[],e[3*t+2]=[],e[3*t+3]=[],s[t+1]=[];let r=o[t].children;for(let n=0,o=r.length;n&lt;o;++n){let o=r[n].children;for(let r=0,i=o.length;r&lt;i;++r){let i=r;0!==t&amp;&amp;++i;let h,d=o[r].getAttribute(&quot;path&quot;),c=&quot;l&quot;;null!=d&amp;&amp;(c=(h=d.match(/\s*([lLcC])\s*(.*)/))[1]);let u=l(h[2]);switch(c){case&quot;l&quot;:0===i?(e[3*t][3*n+3]=u[0].add(e[3*t][3*n]),e[3*t][3*n+1]=a(e[3*t][3*n],e[3*t][3*n+3]),e[3*t][3*n+2]=a(e[3*t][3*n+3],e[3*t][3*n])):1===i?(e[3*t+3][3*n+3]=u[0].add(e[3*t][3*n+3]),e[3*t+1][3*n+3]=a(e[3*t][3*n+3],e[3*t+3][3*n+3]),e[3*t+2][3*n+3]=a(e[3*t+3][3*n+3],e[3*t][3*n+3])):2===i?(0===n&amp;&amp;(e[3*t+3][3*n+0]=u[0].add(e[3*t+3][3*n+3])),e[3*t+3][3*n+1]=a(e[3*t+3][3*n],e[3*t+3][3*n+3]),e[3*t+3][3*n+2]=a(e[3*t+3][3*n+3],e[3*t+3][3*n])):(e[3*t+1][3*n]=a(e[3*t][3*n],e[3*t+3][3*n]),e[3*t+2][3*n]=a(e[3*t+3][3*n],e[3*t][3*n]));break;case&quot;L&quot;:0===i?(e[3*t][3*n+3]=u[0],e[3*t][3*n+1]=a(e[3*t][3*n],e[3*t][3*n+3]),e[3*t][3*n+2]=a(e[3*t][3*n+3],e[3*t][3*n])):1===i?(e[3*t+3][3*n+3]=u[0],e[3*t+1][3*n+3]=a(e[3*t][3*n+3],e[3*t+3][3*n+3]),e[3*t+2][3*n+3]=a(e[3*t+3][3*n+3],e[3*t][3*n+3])):2===i?(0===n&amp;&amp;(e[3*t+3][3*n+0]=u[0]),e[3*t+3][3*n+1]=a(e[3*t+3][3*n],e[3*t+3][3*n+3]),e[3*t+3][3*n+2]=a(e[3*t+3][3*n+3],e[3*t+3][3*n])):(e[3*t+1][3*n]=a(e[3*t][3*n],e[3*t+3][3*n]),e[3*t+2][3*n]=a(e[3*t+3][3*n],e[3*t][3*n]));break;case&quot;c&quot;:0===i?(e[3*t][3*n+1]=u[0].add(e[3*t][3*n]),e[3*t][3*n+2]=u[1].add(e[3*t][3*n]),e[3*t][3*n+3]=u[2].add(e[3*t][3*n])):1===i?(e[3*t+1][3*n+3]=u[0].add(e[3*t][3*n+3]),e[3*t+2][3*n+3]=u[1].add(e[3*t][3*n+3]),e[3*t+3][3*n+3]=u[2].add(e[3*t][3*n+3])):2===i?(e[3*t+3][3*n+2]=u[0].add(e[3*t+3][3*n+3]),e[3*t+3][3*n+1]=u[1].add(e[3*t+3][3*n+3]),0===n&amp;&amp;(e[3*t+3][3*n+0]=u[2].add(e[3*t+3][3*n+3]))):(e[3*t+2][3*n]=u[0].add(e[3*t+3][3*n]),e[3*t+1][3*n]=u[1].add(e[3*t+3][3*n]));break;case&quot;C&quot;:0===i?(e[3*t][3*n+1]=u[0],e[3*t][3*n+2]=u[1],e[3*t][3*n+3]=u[2]):1===i?(e[3*t+1][3*n+3]=u[0],e[3*t+2][3*n+3]=u[1],e[3*t+3][3*n+3]=u[2]):2===i?(e[3*t+3][3*n+2]=u[0],e[3*t+3][3*n+1]=u[1],0===n&amp;&amp;(e[3*t+3][3*n+0]=u[2])):(e[3*t+2][3*n]=u[0],e[3*t+1][3*n]=u[1]);break;default:console.error(&quot;mesh.js: &quot;+c+&quot; invalid path type.&quot;)}if(0===t&amp;&amp;0===n||r&gt;0){let e=window.getComputedStyle(o[r]).stopColor.match(/^rgb\s*\(\s*(\d+)\s*,\s*(\d+)\s*,\s*(\d+)\s*\)$/i),a=window.getComputedStyle(o[r]).stopOpacity,h=255;a&amp;&amp;(h=Math.floor(255*a)),e&amp;&amp;(0===i?(s[t][n]=[],s[t][n][0]=Math.floor(e[1]),s[t][n][1]=Math.floor(e[2]),s[t][n][2]=Math.floor(e[3]),s[t][n][3]=h):1===i?(s[t][n+1]=[],s[t][n+1][0]=Math.floor(e[1]),s[t][n+1][1]=Math.floor(e[2]),s[t][n+1][2]=Math.floor(e[3]),s[t][n+1][3]=h):2===i?(s[t+1][n+1]=[],s[t+1][n+1][0]=Math.floor(e[1]),s[t+1][n+1][1]=Math.floor(e[2]),s[t+1][n+1][2]=Math.floor(e[3]),s[t+1][n+1][3]=h):3===i&amp;&amp;(s[t+1][n]=[],s[t+1][n][0]=Math.floor(e[1]),s[t+1][n][1]=Math.floor(e[2]),s[t+1][n][2]=Math.floor(e[3]),s[t+1][n][3]=h))}}e[3*t+1][3*n+1]=new x,e[3*t+1][3*n+2]=new x,e[3*t+2][3*n+1]=new x,e[3*t+2][3*n+2]=new x,e[3*t+1][3*n+1].x=(-4*e[3*t][3*n].x+6*(e[3*t][3*n+1].x+e[3*t+1][3*n].x)+-2*(e[3*t][3*n+3].x+e[3*t+3][3*n].x)+3*(e[3*t+3][3*n+1].x+e[3*t+1][3*n+3].x)+-1*e[3*t+3][3*n+3].x)/9,e[3*t+1][3*n+2].x=(-4*e[3*t][3*n+3].x+6*(e[3*t][3*n+2].x+e[3*t+1][3*n+3].x)+-2*(e[3*t][3*n].x+e[3*t+3][3*n+3].x)+3*(e[3*t+3][3*n+2].x+e[3*t+1][3*n].x)+-1*e[3*t+3][3*n].x)/9,e[3*t+2][3*n+1].x=(-4*e[3*t+3][3*n].x+6*(e[3*t+3][3*n+1].x+e[3*t+2][3*n].x)+-2*(e[3*t+3][3*n+3].x+e[3*t][3*n].x)+3*(e[3*t][3*n+1].x+e[3*t+2][3*n+3].x)+-1*e[3*t][3*n+3].x)/9,e[3*t+2][3*n+2].x=(-4*e[3*t+3][3*n+3].x+6*(e[3*t+3][3*n+2].x+e[3*t+2][3*n+3].x)+-2*(e[3*t+3][3*n].x+e[3*t][3*n+3].x)+3*(e[3*t][3*n+2].x+e[3*t+2][3*n].x)+-1*e[3*t][3*n].x)/9,e[3*t+1][3*n+1].y=(-4*e[3*t][3*n].y+6*(e[3*t][3*n+1].y+e[3*t+1][3*n].y)+-2*(e[3*t][3*n+3].y+e[3*t+3][3*n].y)+3*(e[3*t+3][3*n+1].y+e[3*t+1][3*n+3].y)+-1*e[3*t+3][3*n+3].y)/9,e[3*t+1][3*n+2].y=(-4*e[3*t][3*n+3].y+6*(e[3*t][3*n+2].y+e[3*t+1][3*n+3].y)+-2*(e[3*t][3*n].y+e[3*t+3][3*n+3].y)+3*(e[3*t+3][3*n+2].y+e[3*t+1][3*n].y)+-1*e[3*t+3][3*n].y)/9,e[3*t+2][3*n+1].y=(-4*e[3*t+3][3*n].y+6*(e[3*t+3][3*n+1].y+e[3*t+2][3*n].y)+-2*(e[3*t+3][3*n+3].y+e[3*t][3*n].y)+3*(e[3*t][3*n+1].y+e[3*t+2][3*n+3].y)+-1*e[3*t][3*n+3].y)/9,e[3*t+2][3*n+2].y=(-4*e[3*t+3][3*n+3].y+6*(e[3*t+3][3*n+2].y+e[3*t+2][3*n+3].y)+-2*(e[3*t+3][3*n].y+e[3*t][3*n+3].y)+3*(e[3*t][3*n+2].y+e[3*t+2][3*n].y)+-1*e[3*t][3*n].y)/9}}this.nodes=e,this.colors=s}paintMesh(t,e){let s=(this.nodes.length-1)/3,r=(this.nodes[0].length-1)/3;if(&quot;bilinear&quot;===this.type||s&lt;2||r&lt;2){let n;for(let o=0;o&lt;s;++o)for(let s=0;s&lt;r;++s){let r=[];for(let t=3*o,e=3*o+4;t&lt;e;++t)r.push(this.nodes[t].slice(3*s,3*s+4));let i=[];i.push(this.colors[o].slice(s,s+2)),i.push(this.colors[o+1].slice(s,s+2)),(n=new m(r,i)).paint(t,e)}}else{let n,o,a,h,l,d,u;const x=s,g=r;s++,r++;let w=new Array(s);for(let t=0;t&lt;s;++t){w[t]=new Array(r);for(let e=0;e&lt;r;++e)w[t][e]=[],w[t][e][0]=this.nodes[3*t][3*e],w[t][e][1]=this.colors[t][e]}for(let t=0;t&lt;s;++t)for(let e=0;e&lt;r;++e)0!==t&amp;&amp;t!==x&amp;&amp;(n=i(w[t-1][e][0],w[t][e][0]),o=i(w[t+1][e][0],w[t][e][0]),w[t][e][2]=c(w[t-1][e][1],w[t][e][1],w[t+1][e][1],n,o)),0!==e&amp;&amp;e!==g&amp;&amp;(n=i(w[t][e-1][0],w[t][e][0]),o=i(w[t][e+1][0],w[t][e][0]),w[t][e][3]=c(w[t][e-1][1],w[t][e][1],w[t][e+1][1],n,o));for(let t=0;t&lt;r;++t){w[0][t][2]=[],w[x][t][2]=[];for(let e=0;e&lt;4;++e)n=i(w[1][t][0],w[0][t][0]),o=i(w[x][t][0],w[x-1][t][0]),w[0][t][2][e]=n&gt;0?2*(w[1][t][1][e]-w[0][t][1][e])/n-w[1][t][2][e]:0,w[x][t][2][e]=o&gt;0?2*(w[x][t][1][e]-w[x-1][t][1][e])/o-w[x-1][t][2][e]:0}for(let t=0;t&lt;s;++t){w[t][0][3]=[],w[t][g][3]=[];for(let e=0;e&lt;4;++e)n=i(w[t][1][0],w[t][0][0]),o=i(w[t][g][0],w[t][g-1][0]),w[t][0][3][e]=n&gt;0?2*(w[t][1][1][e]-w[t][0][1][e])/n-w[t][1][3][e]:0,w[t][g][3][e]=o&gt;0?2*(w[t][g][1][e]-w[t][g-1][1][e])/o-w[t][g-1][3][e]:0}for(let s=0;s&lt;x;++s)for(let r=0;r&lt;g;++r){let n=i(w[s][r][0],w[s+1][r][0]),o=i(w[s][r+1][0],w[s+1][r+1][0]),c=i(w[s][r][0],w[s][r+1][0]),x=i(w[s+1][r][0],w[s+1][r+1][0]),g=[[],[],[],[]];for(let t=0;t&lt;4;++t){(d=[])[0]=w[s][r][1][t],d[1]=w[s+1][r][1][t],d[2]=w[s][r+1][1][t],d[3]=w[s+1][r+1][1][t],d[4]=w[s][r][2][t]*n,d[5]=w[s+1][r][2][t]*n,d[6]=w[s][r+1][2][t]*o,d[7]=w[s+1][r+1][2][t]*o,d[8]=w[s][r][3][t]*c,d[9]=w[s+1][r][3][t]*x,d[10]=w[s][r+1][3][t]*c,d[11]=w[s+1][r+1][3][t]*x,d[12]=0,d[13]=0,d[14]=0,d[15]=0,u=f(d);for(let e=0;e&lt;9;++e){g[t][e]=[];for(let s=0;s&lt;9;++s)g[t][e][s]=p(u,e/8,s/8),g[t][e][s]&gt;255?g[t][e][s]=255:g[t][e][s]&lt;0&amp;&amp;(g[t][e][s]=0)}}h=[];for(let t=3*s,e=3*s+4;t&lt;e;++t)h.push(this.nodes[t].slice(3*r,3*r+4));l=y(h);for(let s=0;s&lt;8;++s)for(let r=0;r&lt;8;++r)(a=new m(l[s][r],[[[g[0][s][r],g[1][s][r],g[2][s][r],g[3][s][r]],[g[0][s][r+1],g[1][s][r+1],g[2][s][r+1],g[3][s][r+1]]],[[g[0][s+1][r],g[1][s+1][r],g[2][s+1][r],g[3][s+1][r]],[g[0][s+1][r+1],g[1][s+1][r+1],g[2][s+1][r+1],g[3][s+1][r+1]]]])).paint(t,e)}}}transform(t){if(t instanceof x)for(let e=0,s=this.nodes.length;e&lt;s;++e)for(let s=0,r=this.nodes[0].length;s&lt;r;++s)this.nodes[e][s]=this.nodes[e][s].add(t);else if(t instanceof g)for(let e=0,s=this.nodes.length;e&lt;s;++e)for(let s=0,r=this.nodes[0].length;s&lt;r;++s)this.nodes[e][s]=this.nodes[e][s].transform(t)}scale(t){for(let e=0,s=this.nodes.length;e&lt;s;++e)for(let s=0,r=this.nodes[0].length;s&lt;r;++s)this.nodes[e][s]=this.nodes[e][s].scale(t)}}document.querySelectorAll(&quot;rect,circle,ellipse,path,text&quot;).forEach((r,n)=&gt;{let o=r.getAttribute(&quot;id&quot;);o||(o=&quot;patchjs_shape&quot;+n,r.setAttribute(&quot;id&quot;,o));const i=r.style.fill.match(/^url\(\s*&quot;?\s*#([^\s&quot;]+)&quot;?\s*\)/),a=r.style.stroke.match(/^url\(\s*&quot;?\s*#([^\s&quot;]+)&quot;?\s*\)/);if(i&amp;&amp;i[1]){const a=document.getElementById(i[1]);if(a&amp;&amp;&quot;meshgradient&quot;===a.nodeName){const i=r.getBBox();let l=document.createElementNS(s,&quot;canvas&quot;);d(l,{width:i.width,height:i.height});const c=l.getContext(&quot;2d&quot;);let u=c.createImageData(i.width,i.height);const f=new b(a);&quot;objectBoundingBox&quot;===a.getAttribute(&quot;gradientUnits&quot;)&amp;&amp;f.scale(new x(i.width,i.height));const p=a.getAttribute(&quot;gradientTransform&quot;);null!=p&amp;&amp;f.transform(h(p)),&quot;userSpaceOnUse&quot;===a.getAttribute(&quot;gradientUnits&quot;)&amp;&amp;f.transform(new x(-i.x,-i.y)),f.paintMesh(u.data,l.width),c.putImageData(u,0,0);const y=document.createElementNS(t,&quot;image&quot;);d(y,{width:i.width,height:i.height,x:i.x,y:i.y});let g=l.toDataURL();y.setAttributeNS(e,&quot;xlink:href&quot;,g),r.parentNode.insertBefore(y,r),r.style.fill=&quot;none&quot;;const w=document.createElementNS(t,&quot;use&quot;);w.setAttributeNS(e,&quot;xlink:href&quot;,&quot;#&quot;+o);const m=&quot;patchjs_clip&quot;+n,M=document.createElementNS(t,&quot;clipPath&quot;);M.setAttribute(&quot;id&quot;,m),M.appendChild(w),r.parentElement.insertBefore(M,r),y.setAttribute(&quot;clip-path&quot;,&quot;url(#&quot;+m+&quot;)&quot;),u=null,l=null,g=null}}if(a&amp;&amp;a[1]){const o=document.getElementById(a[1]);if(o&amp;&amp;&quot;meshgradient&quot;===o.nodeName){const i=parseFloat(r.style.strokeWidth.slice(0,-2))*(parseFloat(r.style.strokeMiterlimit)||parseFloat(r.getAttribute(&quot;stroke-miterlimit&quot;))||1),a=r.getBBox(),l=Math.trunc(a.width+i),c=Math.trunc(a.height+i),u=Math.trunc(a.x-i/2),f=Math.trunc(a.y-i/2);let p=document.createElementNS(s,&quot;canvas&quot;);d(p,{width:l,height:c});const y=p.getContext(&quot;2d&quot;);let g=y.createImageData(l,c);const w=new b(o);&quot;objectBoundingBox&quot;===o.getAttribute(&quot;gradientUnits&quot;)&amp;&amp;w.scale(new x(l,c));const m=o.getAttribute(&quot;gradientTransform&quot;);null!=m&amp;&amp;w.transform(h(m)),&quot;userSpaceOnUse&quot;===o.getAttribute(&quot;gradientUnits&quot;)&amp;&amp;w.transform(new x(-u,-f)),w.paintMesh(g.data,p.width),y.putImageData(g,0,0);const M=document.createElementNS(t,&quot;image&quot;);d(M,{width:l,height:c,x:0,y:0});let S=p.toDataURL();M.setAttributeNS(e,&quot;xlink:href&quot;,S);const k=&quot;pattern_clip&quot;+n,A=document.createElementNS(t,&quot;pattern&quot;);d(A,{id:k,patternUnits:&quot;userSpaceOnUse&quot;,width:l,height:c,x:u,y:f}),A.appendChild(M),o.parentNode.appendChild(A),r.style.stroke=&quot;url(#&quot;+k+&quot;)&quot;,g=null,p=null,S=null}}})}();
+</script>
+</svg>

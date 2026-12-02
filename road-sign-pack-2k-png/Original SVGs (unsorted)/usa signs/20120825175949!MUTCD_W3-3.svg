@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://web.resource.org/cc/"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="1021.913"
+   height="1021.913"
+   id="svg2"
+   sodipodi:version="0.32"
+   inkscape:version="0.44"
+   version="1.0"
+   sodipodi:docbase="C:\Documents and Settings\ltljltlj\Desktop\Signs\Warning Signs"
+   sodipodi:docname="Signal Ahead sign (Done).svg">
+  <defs
+     id="defs4" />
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     gridtolerance="10000"
+     guidetolerance="10"
+     objecttolerance="10"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="0.75544571"
+     inkscape:cx="510.95663"
+     inkscape:cy="510.95663"
+     inkscape:document-units="px"
+     inkscape:current-layer="layer1"
+     width="1021.913px"
+     height="1021.913px"
+     inkscape:window-width="1280"
+     inkscape:window-height="968"
+     inkscape:window-x="-4"
+     inkscape:window-y="-4" />
+  <metadata
+     id="metadata7">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <path
+       transform="matrix(0.707107,-0.707107,0.707107,0.707107,0,0)"
+       style="color:black;fill:#fcd116;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.8735441;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;marker-mid:none;marker-end:none;visibility:visible;display:inline;overflow:visible"
+       d="M -328.12495,347.6015 L 328.12526,347.6015 C 354.09402,347.6015 375.00027,368.50776 375.00027,394.47652 L 375.00027,1050.7267 C 375.00027,1076.6955 354.09402,1097.6017 328.12526,1097.6017 L -328.12495,1097.6017 C -354.09371,1097.6017 -374.99997,1076.6955 -374.99997,1050.7267 L -374.99997,394.47652 C -374.99997,368.50776 -354.09371,347.6015 -328.12495,347.6015 z "
+       id="rect1872" />
+    <path
+       transform="matrix(0.707107,-0.707107,0.707107,0.707107,0,0)"
+       style="color:black;fill:black;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.8735441;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;marker-mid:none;marker-end:none;visibility:visible;display:inline;overflow:visible"
+       d="M -328.12496,360.10153 L 328.12526,360.10153 C 347.16902,360.10153 362.50027,375.43279 362.50027,394.47654 L 362.50027,1050.7268 C 362.50027,1069.7705 347.16902,1085.1018 328.12526,1085.1018 L -328.12496,1085.1018 C -347.16871,1085.1018 -362.49997,1069.7705 -362.49997,1050.7268 L -362.49997,394.47654 C -362.49997,375.43279 -347.16871,360.10153 -328.12496,360.10153 z "
+       id="rect2760" />
+    <path
+       transform="matrix(0.707107,-0.707107,0.707107,0.707107,0,0)"
+       style="color:black;fill:#fcd116;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.8735441;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;marker-mid:none;marker-end:none;visibility:visible;display:inline;overflow:visible"
+       d="M -328.12496,378.85153 L 328.12521,378.85153 C 336.78146,378.85153 343.75021,385.82028 343.75021,394.47654 L 343.75021,1050.7267 C 343.75021,1059.383 336.78146,1066.3517 328.12521,1066.3517 L -328.12496,1066.3517 C -336.78122,1066.3517 -343.74997,1059.383 -343.74997,1050.7267 L -343.74997,394.47654 C -343.74997,385.82028 -336.78122,378.85153 -328.12496,378.85153 z "
+       id="rect2762" />
+    <path
+       style="color:black;fill:black;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.8735441;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;marker-mid:none;marker-end:none;visibility:visible;display:inline;overflow:visible"
+       d="M 385.95651,167.20653 L 635.95651,167.20653 L 635.95651,854.70653 L 385.95651,854.70653 L 385.95651,167.20653 z "
+       id="rect3649" />
+    <path
+       style="color:black;fill:#fcd116;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.8735441;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;marker-mid:none;marker-end:none;visibility:visible;display:inline;overflow:visible"
+       d="M 510.95651,417.20651 C 562.89401,417.20651 604.70651,459.01901 604.70651,510.95651 C 604.70651,562.89401 562.89401,604.70651 510.95651,604.70651 C 459.01901,604.70651 417.20651,562.89401 417.20651,510.95651 C 417.20651,459.01901 459.01901,417.20651 510.95651,417.20651 z "
+       id="rect3651" />
+    <path
+       style="color:black;fill:#006b54;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.8735441;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;marker-mid:none;marker-end:none;visibility:visible;display:inline;overflow:visible"
+       d="M 510.957,635.95605 C 562.8945,635.95605 604.707,677.76855 604.707,729.70605 C 604.707,781.64355 562.8945,823.45605 510.957,823.45605 C 459.0195,823.45605 417.207,781.64355 417.207,729.70605 C 417.207,677.76855 459.0195,635.95605 510.957,635.95605 z "
+       id="rect3653" />
+    <path
+       style="color:black;fill:#af1e2d;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.8735441;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;marker-mid:none;marker-end:none;visibility:visible;display:inline;overflow:visible"
+       d="M 510.957,198.45602 C 562.8945,198.45602 604.707,240.26852 604.707,292.20602 C 604.707,344.14352 562.8945,385.95602 510.957,385.95602 C 459.0195,385.95602 417.207,344.14352 417.207,292.20602 C 417.207,240.26852 459.0195,198.45602 510.957,198.45602 z "
+       id="rect3655" />
+  </g>
+</svg>
